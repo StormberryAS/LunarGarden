@@ -17,6 +17,10 @@
 # description.txt is excluded (6 November 2026). It is the planning note from the start of
 # the project, not part of the app, and no served file links it.
 #
+# NOTICE is excluded (15 December 2026). The third-party notices moved out of LICENSE into
+# NOTICE so that GitHub detects the MIT licence; like LICENSE it is a repository document,
+# not part of the app.
+#
 # TypeScript (5 November 2026): the page code is written in ts/ and compiled by tools/build-ts.sh
 # into app.js, which IS published (GitHub Pages has no build step, so the compiled file is
 # committed), as is the vendored suncalc.js. The sources (ts/, with the SunCalc declarations), the
@@ -32,6 +36,7 @@ theme: null
 exclude:
   - DISCLAIMER.md
   - LICENSE
+  - NOTICE
   - README.md
   - description.txt
   - bump_assets.py
